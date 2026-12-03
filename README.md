@@ -77,6 +77,16 @@
 | القطر الأدنى | 16.191 mm | 16.191 mm |
 | فحص الإجهاد | PASS | PASS |
 
+ناتج التشغيل المتوقع للمثال الثاني:
+
+    SOLID SHAFT TORSION ANALYSIS
+    Polar moment J       : 3.834952e-08 m^4
+    Maximum shear stress : 16.297 MPa
+    Angle of twist       : 0.747 degrees
+    Factor of safety     : 3.682
+    Required diameter    : 16.191 mm
+    Allowable stress check: PASS
+
 أوامر إعادة إنتاج المثالين:
 
     python shaft_torsion.py --torque 100 --length 1 --diameter 20 --allowable 80 --shear-modulus 80
